@@ -1,0 +1,3 @@
+name: xiao48-uf2-reboot
+build:
+  cmake: .

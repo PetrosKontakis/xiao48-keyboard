@@ -1,0 +1,6 @@
+if SHIELD_XIAO48
+
+config ZMK_KEYBOARD_NAME
+    default "XIAO48"
+
+endif

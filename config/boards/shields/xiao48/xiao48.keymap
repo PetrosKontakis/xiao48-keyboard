@@ -1,0 +1,81 @@
+#include <behaviors.dtsi>
+#include <dt-bindings/zmk/keys.h>
+
+#define QWERTY  0
+#define COLEMAK 1
+#define LOWER   2
+#define RAISE   3
+#define FN      4
+
+/ {
+    behaviors {
+        /* tap = Space, hold = layer (used for Lower and Raise) */
+        lt_sp: layer_tap_space {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "balanced";
+            tapping-term-ms = <200>;
+            quick-tap-ms = <175>;
+            bindings = <&mo>, <&kp>;
+        };
+    };
+
+    macros {
+        layout_help: layout_help { compatible = "zmk,behavior-macro"; #binding-cells = <0>; wait-ms = <10>; tap-ms = <10>;
+            bindings = <&kp LS(X) &kp LS(I) &kp LS(A) &kp LS(O) &kp N4 &kp N8 &kp SPACE &kp DOT &kp SPACE &kp EQUAL &kp SPACE &kp N &kp O &kp R &kp M &kp A &kp L &kp SPACE &kp K &kp E &kp Y &kp RET &kp LS(L) &kp LS(O) &kp LS(W) &kp LS(E) &kp LS(R) &kp SPACE &kp H &kp O &kp L &kp D &kp SPACE &kp L &kp E &kp F &kp T &kp SPACE &kp LS(S) &kp P &kp C &kp RET &kp DOT &kp SPACE &kp LS(P) &kp G &kp LS(U) &kp P &kp SPACE &kp LS(H) &kp O &kp M &kp E &kp SPACE &kp LS(U) &kp P &kp SPACE &kp LS(E) &kp N &kp D &kp SPACE &kp DOT &kp SPACE &kp DOT &kp SPACE &kp DOT &kp SPACE &kp LS(U) &kp P &kp SPACE &kp DOT &kp SPACE &kp LS(P) &kp R &kp T &kp SPACE &kp DOT &kp RET &kp DOT &kp SPACE &kp LS(P) &kp G &kp LS(D) &kp N &kp SPACE &kp LS(L) &kp F &kp SPACE &kp LS(D) &kp N &kp SPACE &kp LS(R) &kp T &kp SPACE &kp DOT &kp SPACE &kp DOT &kp SPACE &kp LS(L) &kp F &kp SPACE &kp LS(D) &kp N &kp SPACE &kp LS(R) &kp T &kp SPACE &kp LS(E) &kp N &kp T &kp SPACE &kp DOT &kp RET &kp LS(R) &kp LS(A) &kp LS(I) &kp LS(S) &kp LS(E) &kp SPACE &kp H &kp O &kp L &kp D &kp SPACE &kp R &kp I &kp G &kp H &kp T &kp SPACE &kp LS(S) &kp P &kp C &kp RET &kp GRAVE &kp SPACE &kp N1 &kp SPACE &kp N2 &kp SPACE &kp N3 &kp SPACE &kp N4 &kp SPACE &kp N5 &kp SPACE &kp N6 &kp SPACE &kp N7 &kp SPACE &kp N8 &kp SPACE &kp N9 &kp SPACE &kp N0 &kp SPACE &kp LS(D) &kp E &kp L &kp RET &kp DOT &kp SPACE &kp EXCL &kp SPACE &kp AT &kp SPACE &kp HASH &kp SPACE &kp DLLR &kp SPACE &kp PRCNT &kp SPACE &kp CARET &kp SPACE &kp AMPS &kp SPACE &kp STAR &kp SPACE &kp LPAR &kp SPACE &kp LS(E) &kp N &kp T &kp SPACE &kp BSLH &kp RET &kp DOT &kp SPACE &kp MINUS &kp SPACE &kp EQUAL &kp SPACE &kp LBKT &kp SPACE &kp RBKT &kp SPACE &kp PIPE &kp SPACE &kp UNDER &kp SPACE &kp PLUS &kp SPACE &kp LBRC &kp SPACE &kp RBRC &kp SPACE &kp RPAR &kp SPACE &kp DOT &kp RET &kp LS(F) &kp LS(N) &kp SPACE &kp H &kp O &kp L &kp D &kp SPACE &kp LS(F) &kp N &kp RET &kp LS(F) &kp N1 &kp SPACE &kp LS(F) &kp N2 &kp SPACE &kp LS(F) &kp N3 &kp SPACE &kp LS(F) &kp N4 &kp SPACE &kp LS(F) &kp N5 &kp SPACE &kp LS(F) &kp N6 &kp SPACE &kp LS(F) &kp N7 &kp SPACE &kp LS(F) &kp N8 &kp SPACE &kp LS(F) &kp N9 &kp SPACE &kp LS(F) &kp N1 &kp N0 &kp SPACE &kp LS(F) &kp N1 &kp N1 &kp SPACE &kp LS(F) &kp N1 &kp N2 &kp RET &kp DOT &kp SPACE &kp LS(M) &kp U &kp T &kp E &kp SPACE &kp LS(V) &kp O &kp L &kp MINUS &kp SPACE &kp LS(V) &kp O &kp L &kp PLUS &kp SPACE &kp LS(P) &kp R &kp E &kp V &kp SPACE &kp LS(P) &kp L &kp A &kp Y &kp SPACE &kp LS(N) &kp E &kp X &kp T &kp SPACE &kp DOT &kp SPACE &kp DOT &kp SPACE &kp LS(H) &kp E &kp L &kp P &kp SPACE &kp DOT &kp SPACE &kp DOT &kp RET &kp LS(Q) &kp W &kp E &kp R &kp T &kp Y &kp SPACE &kp LS(C) &kp O &kp L &kp E &kp M &kp A &kp K &kp SPACE &kp DOT &kp SPACE &kp DOT &kp SPACE &kp DOT &kp SPACE &kp DOT &kp SPACE &kp DOT &kp SPACE &kp DOT &kp SPACE &kp DOT &kp SPACE &kp LS(R) &kp E &kp S &kp E &kp T &kp SPACE &kp LS(F) &kp L &kp A &kp S &kp H &kp SPACE &kp LS(E) &kp N &kp T &kp RET>; };
+    };
+
+    keymap {
+        compatible = "zmk,keymap";
+
+        qwerty_layer {
+            display-name = "QWERTY";
+            bindings = <
+&kp ESC   &kp Q    &kp W    &kp E    &kp R     &kp T     &kp Y     &kp U     &kp I     &kp O    &kp P    &kp BSPC
+&kp TAB   &kp A    &kp S    &kp D    &kp F     &kp G     &kp H     &kp J     &kp K     &kp L    &kp SEMI &kp SQT
+&kp LSHFT &kp Z    &kp X    &kp C    &kp V     &kp B     &kp N     &kp M     &kp COMMA &kp DOT  &kp FSLH &kp RET
+&kp LCTRL &kp LALT &kp LGUI &mo FN   &lt_sp LOWER SPACE &kp SPACE &kp SPACE &lt_sp RAISE SPACE &kp LEFT  &kp DOWN &kp UP   &kp RIGHT
+            >;
+        };
+
+        colemak_layer {
+            display-name = "Colemak";
+            bindings = <
+&trans &kp Q  &kp W  &kp F  &kp P  &kp G  &kp J  &kp L  &kp U  &kp Y  &kp SEMI &trans
+&trans &kp A  &kp R  &kp S  &kp T  &kp D  &kp H  &kp N  &kp E  &kp I  &kp O    &trans
+&trans &kp Z  &kp X  &kp C  &kp V  &kp B  &kp K  &kp M  &trans &trans &trans   &trans
+&trans &trans &trans &trans &trans &trans &trans &trans &trans &trans &trans   &trans
+            >;
+        };
+
+        lower_layer {
+            display-name = "Lower (nav)";
+            bindings = <
+&trans &kp PG_UP &kp HOME &kp UP   &kp END   &trans &trans &trans   &kp UP   &trans    &kp PSCRN &trans
+&trans &kp PG_DN &kp LEFT &kp DOWN &kp RIGHT &trans &trans &kp LEFT &kp DOWN &kp RIGHT &kp RET   &trans
+&trans &trans    &trans   &trans   &trans    &trans &trans &trans   &trans   &trans    &trans    &trans
+&trans &trans    &trans   &trans   &trans    &trans &trans &trans   &trans   &trans    &trans    &trans
+            >;
+        };
+
+        raise_layer {
+            display-name = "Raise (num/sym)";
+            bindings = <
+&kp GRAVE &kp N1    &kp N2    &kp N3   &kp N4   &kp N5    &kp N6    &kp N7   &kp N8   &kp N9   &kp N0   &kp DEL
+&trans    &kp EXCL  &kp AT    &kp HASH &kp DLLR &kp PRCNT &kp CARET &kp AMPS &kp STAR &kp LPAR &kp RET  &kp BSLH
+&trans    &kp MINUS &kp EQUAL &kp LBKT &kp RBKT &kp PIPE  &kp UNDER &kp PLUS &kp LBRC &kp RBRC &kp RPAR &trans
+&trans    &trans    &trans    &trans   &trans   &trans    &trans    &trans   &trans   &trans   &trans   &trans
+            >;
+        };
+
+        fn_layer {
+            display-name = "Fn";
+            bindings = <
+&kp F1     &kp F2      &kp F3       &kp F4       &kp F5     &kp F6   &kp F7     &kp F8 &kp F9 &kp F10 &kp F11    &kp F12
+&trans     &kp C_MUTE  &kp C_VOL_DN &kp C_VOL_UP &kp C_PREV &kp C_PP &kp C_NEXT &trans &trans &layout_help &trans &trans
+&to QWERTY &to COLEMAK &trans       &trans       &trans     &trans   &trans     &trans &trans &sys_reset &bootloader &kp RET
+&trans     &trans      &trans       &trans       &trans     &trans   &trans     &trans &trans &trans  &trans     &trans
+            >;
+        };
+    };
+};

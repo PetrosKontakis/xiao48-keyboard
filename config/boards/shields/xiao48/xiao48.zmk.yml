@@ -1,0 +1,8 @@
+file_format: "1"
+id: xiao48
+name: XIAO48
+type: shield
+url: https://example.com/xiao48
+requires: [seeed_xiao]
+features:
+  - keys
