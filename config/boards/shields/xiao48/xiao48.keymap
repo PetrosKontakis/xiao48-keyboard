@@ -22,7 +22,7 @@
 
     macros {
         layout_help: layout_help { compatible = "zmk,behavior-macro"; #binding-cells = <0>; wait-ms = <10>; tap-ms = <10>;
-            bindings = <&macro_wait_time 600 &kp LG(SPACE) &macro_wait_time 10 &kp H &kp T &kp T &kp P &kp S &kp COLON &kp FSLH &kp FSLH &kp G &kp I &kp T &kp H &kp U &kp B &kp DOT &kp C &kp O &kp M &kp FSLH &kp LS(P) &kp E &kp T &kp R &kp O &kp S &kp LS(K) &kp O &kp N &kp T &kp A &kp K &kp I &kp S &kp FSLH &kp X &kp I &kp A &kp O &kp N4 &kp N8 &kp MINUS &kp K &kp E &kp Y &kp B &kp O &kp A &kp R &kp D &kp FSLH &kp B &kp L &kp O &kp B &kp FSLH &kp M &kp A &kp I &kp N &kp FSLH &kp D &kp O &kp C &kp S &kp FSLH &kp LS(X) &kp LS(I) &kp LS(A) &kp LS(O) &kp N4 &kp N8 &kp MINUS &kp L &kp A &kp Y &kp E &kp R &kp S &kp DOT &kp P &kp D &kp F &macro_wait_time 600 &kp RET>; };
+            bindings = <&macro_wait_time 1000 &kp LG(SPACE) &macro_wait_time 10 &kp H &kp T &kp T &kp P &kp S &kp COLON &kp FSLH &kp FSLH &kp G &kp I &kp T &kp H &kp U &kp B &kp DOT &kp C &kp O &kp M &kp FSLH &kp LS(P) &kp E &kp T &kp R &kp O &kp S &kp LS(K) &kp O &kp N &kp T &kp A &kp K &kp I &kp S &kp FSLH &kp X &kp I &kp A &kp O &kp N4 &kp N8 &kp MINUS &kp K &kp E &kp Y &kp B &kp O &kp A &kp R &kp D &kp FSLH &kp B &kp L &kp O &kp B &kp FSLH &kp M &kp A &kp I &kp N &kp FSLH &kp D &kp O &kp C &kp S &kp FSLH &kp LS(X) &kp LS(I) &kp LS(A) &kp LS(O) &kp N4 &kp N8 &kp MINUS &kp L &kp A &kp Y &kp E &kp R &kp S &kp DOT &kp P &kp D &macro_wait_time 1500 &kp F &macro_wait_time 10 &kp RET>; };
     };
 
     keymap {
